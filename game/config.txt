@@ -1,0 +1,6 @@
+Game_name:新的游戏;
+Game_key:1471d5eb3d73b48;
+Title_img:808df74ce10597d113bccadef2812c6d.jpg;
+Title_bgm:s_Title.mp3;
+Textbox_theme:imss;
+Game_Logo:;

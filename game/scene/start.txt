@@ -1,0 +1,7 @@
+; 初始场景，以及特效演示
+bgm:none;
+intro:你好|欢迎来到物理的世界 -fontSize=medium -backgroundColor=rgba(0, 0, 0, 1) -fontColor=rgba(255, 255, 255, 1) -animation=fadeIn -delayTime=1500;
+changeBg:9ff34d61e4d27e825dc82173091770dd.jpg;
+:请选择旋钮;
+choose:蓝色:lan.txt|红色:hong.txt;
+end;
